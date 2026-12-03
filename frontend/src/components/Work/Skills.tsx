@@ -13,18 +13,42 @@ gsap.registerPlugin(ScrollTrigger);
 // Skills data for each category
 const skillsData = {
   languages: ["Python", "TypeScript", "JavaScript", "SQL", "C++", "Java"],
-  libraries: [
+  dataAndML: [
+    "Excel",
+    "Pandas",
+    "NumPy",
+    "Matplotlib",
+    "EDA",
+    "Statistics",
+    "Scikit-Learn",
+    "Regression",
+    "Random Forest",
+    "K-Means",
+  ],
+  deepLearningAndGenAI: [
+    "Neural Networks",
+    "Backpropagation",
+    "CNNs",
+    "Embeddings",
+    "Vector Search",
+    "RAG",
+    "LLM Agents",
+    "LangChain",
+    "LangGraph",
+    "Llama 3.1",
+  ],
+  tools: [
     "Next.js",
     "React",
-    "FastAPI",
     "Node.js",
-    "LangGraph",
-    "TailwindCSS",
-    "Socket.io",
-    "GSAP",
+    "FastAPI",
+    "Docker",
+    "AWS",
+    "PostgreSQL",
+    "Redis",
+    "Git & GitHub",
+    "Postman",
   ],
-  tools: ["Docker", "AWS", "PostgreSQL", "MongoDB", "Redis", "Postman"],
-  versionControl: ["Git", "GitHub", "Vercel", "Render"],
 };
 
 const Skills = () => {
@@ -119,11 +143,11 @@ const Skills = () => {
                 {activeCard === "languages" && (
                   <div className="absolute inset-0 flex items-center justify-center z-10 px-8 animate-fadeIn top-[12vh]">
                     <div className="bg-white/10 backdrop-blur-xl rounded-2xl p-8 border border-white/30 shadow-2xl w-full max-w-sm">
-                      <div className="flex flex-col gap-6 items-center">
+                      <div className="flex flex-col gap-4 items-center">
                         {skillsData.languages.map((skill, idx) => (
                           <div
                             key={idx}
-                            className="text-white text-3xl font-bold transition-all duration-300 hover:scale-110 hover:text-[var(--hover-color)]"
+                            className="text-white text-2xl font-bold transition-all duration-300 hover:scale-110 hover:text-[var(--hover-color)]"
                             style={
                               {
                                 fontFamily: "coolvetica",
@@ -169,11 +193,11 @@ const Skills = () => {
                 {activeCard === "libraries" && (
                   <div className="absolute inset-0 flex items-center justify-center z-10 px-8 animate-fadeIn top-[12vh]">
                     <div className="bg-white/10 backdrop-blur-xl rounded-2xl p-8 border border-white/30 shadow-2xl w-full max-w-sm">
-                      <div className="flex flex-col gap-6 items-center">
-                        {skillsData.libraries.map((skill, idx) => (
+                      <div className="flex flex-col gap-4 items-center">
+                        {skillsData.dataAndML.map((skill, idx) => (
                           <div
                             key={idx}
-                            className="text-white text-3xl font-bold transition-all duration-300 hover:scale-110 hover:text-[var(--hover-color)]"
+                            className="text-white text-2xl font-bold transition-all duration-300 hover:scale-110 hover:text-[var(--hover-color)]"
                             style={
                               {
                                 fontFamily: "coolvetica",
@@ -190,11 +214,11 @@ const Skills = () => {
                 )}
               </div>
               <p className="absolute mx-4 font-sugo w-full -bottom-16 pt-20 text-white text-5xl font-bold uppercase tracking-widest">
-                Lib/Frame
+                DATA / ML
               </p>
             </div>
 
-            {/* TOOLS Column */}
+            {/* DEVELOPMENT Column */}
             <div
               className={`flex-1 min-w-[300px] relative transition-all duration-600 ease-in-out cursor-pointer group ${
                 activeCard === "tools"
@@ -219,11 +243,11 @@ const Skills = () => {
                 {activeCard === "tools" && (
                   <div className="absolute inset-0 flex items-center justify-center z-10 px-8 animate-fadeIn top-[12vh]">
                     <div className="bg-white/10 backdrop-blur-xl rounded-2xl p-8 border border-white/30 shadow-2xl w-full max-w-sm">
-                      <div className="flex flex-col gap-6 items-center">
+                      <div className="flex flex-col gap-4 items-center">
                         {skillsData.tools.map((skill, idx) => (
                           <div
                             key={idx}
-                            className="text-white text-3xl font-bold transition-all duration-300 hover:scale-110 hover:text-[var(--hover-color)]"
+                            className="text-white text-2xl font-bold transition-all duration-300 hover:scale-110 hover:text-[var(--hover-color)]"
                             style={
                               {
                                 fontFamily: "coolvetica",
@@ -245,7 +269,7 @@ const Skills = () => {
                   color: secondaryColor,
                 }}
               >
-                Tools
+                Development
               </p>
             </div>
 
@@ -253,8 +277,8 @@ const Skills = () => {
             <div
               className={`flex-1 min-w-[300px] relative transition-all duration-600 ease-in-out cursor-pointer group ${
                 activeCard === "versionControl"
-                  ? "bottom-[120px]"
-                  : "bottom-0 hover:bottom-[120px]"
+                  ? "bottom-[80px]"
+                  : "bottom-0 hover:bottom-[80px]"
               }`}
               onClick={() => handleCardClick("versionControl")}
             >
@@ -274,11 +298,11 @@ const Skills = () => {
                 {activeCard === "versionControl" && (
                   <div className="absolute inset-0 flex items-center justify-center z-10 px-8 animate-fadeIn top-[12vh]">
                     <div className="bg-white/10 backdrop-blur-xl rounded-2xl p-8 border border-white/30 shadow-2xl w-full max-w-sm">
-                      <div className="flex flex-col gap-6 items-center">
-                        {skillsData.versionControl.map((skill, idx) => (
+                      <div className="flex flex-col gap-4 items-center">
+                        {skillsData.deepLearningAndGenAI.map((skill, idx) => (
                           <div
                             key={idx}
-                            className="text-white text-3xl font-bold transition-all duration-300 hover:scale-110 hover:text-[var(--hover-color)]"
+                            className="text-white text-2xl font-bold transition-all duration-300 hover:scale-110 hover:text-[var(--hover-color)]"
                             style={
                               {
                                 fontFamily: "coolvetica",
@@ -294,8 +318,8 @@ const Skills = () => {
                   </div>
                 )}
               </div>
-              <p className="absolute mx-4 font-sugo w-full -bottom-26 pt-20 text-white text-5xl font-bold uppercase tracking-widest">
-                Version Control
+              <p className="absolute mx-4 font-sugo w-full -bottom-16 pt-20 text-white text-5xl font-bold uppercase tracking-widest">
+                DL / GENAI
               </p>
             </div>
           </div>

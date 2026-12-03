@@ -21,10 +21,10 @@ const Work = () => {
         "Finding meaning in numbers through analysis, structure, and logic.",
     },
     {
-      text: "SYSTEM",
+      text: "MODELS",
       highlight: false,
       brief:
-        "Engineering foundations that support growth, change, and complexity.",
+        "Machine learning that turns data into predictions and decisions.",
     },
     {
       text: "CONTENT",

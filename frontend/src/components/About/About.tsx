@@ -15,8 +15,7 @@ const About = () => {
         className="text-[1.5rem] sm:text-[2rem] md:text-[2.5rem] font-coolvetica tracking-[1px] sm:tracking-[2px] my-[6vh] md:my-[10vh]"
         style={{ color: secondaryColor }}
       >
-        <b style={{ color: primaryColor }}>Full-stack developer</b> transitioning
-        into data science, focused on building data-driven systems.
+        <b style={{ color: primaryColor }}>Full-stack developer</b> building end-to-end products, now applying <b style={{ color: primaryColor }}>data science and ML</b> to make them smarter.
       </p>
       <p
         className="text-[0.9rem] sm:text-[1rem] font-coolvetica tracking-[1px] sm:tracking-[2px] mt-[6vh] md:mt-[10vh]"
